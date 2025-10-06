@@ -1,0 +1,60 @@
+<html>
+    <head>
+        <title>pricing table</title>
+        <style>
+           body{
+                margin: 0;
+                padding: 0;
+                box-sizing:border-box;
+            }
+            body{font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;background-color:red;display:flex;justify-content:center;align-items:center;height:100vh;padding:20px;}
+            .pricing container{display:flex;justify-content:center;gap:30px;flex-wrap:wrap;}
+            .pricing-card{background-color:white;box-shadow:0 4px 10px rgba(0,0,0,0.1);border-radius:8px;padding:20px;width:300px;text-align:center;transition:transform 0.3s ease;}
+            .pricing-card:hover{transform:translate y(-10px);}
+            .pricing-card.plan-name{font-size:1.8cm;font-weight:bold;color:#333;margin-bottom:10px;}
+            .pricing-card.price{font-size:2.5cm;font-weight:bold;color:#ff6347;margin-bottom:20px;}
+            .pricing-card.price span{font-size:0.5cm;color:#777;}
+            .pricing-card.features li{margin-bottom:10px;color:#555;}
+            .pricing-card.cta-button{background-color:#ff6347;color:white;border-radius:30px;padding:10px 20px;border-radius:30px;font-size:1.1cm;text-decoration:none;transition:background-color 0.3s ease;}
+            .pricing-card.cta-button:hover{background-color: #e5533d;}
+            /*responsive design*/
+            @media (max-width:768px){.pricing-container{flex-direction:column;align-items:center;}
+            .pricing-card{width:80%;margin-bottom:20px;}
+        }
+        </style>
+    </head>
+    <body>
+        <div class="pricing-container">
+         <div class="pricing-card">
+         <div class="plan-name">basic plan</div>
+         <div class="price">$19<span>/month</span></div>
+          <ul class="features">
+            <li>10gb storage </li>
+            <li>5 users      </li>
+            <li>email support</li>
+         </ul>
+         <a href="#" class="cta-button">choose plan</a>
+         </div>
+         <div class="pricing-card">
+         <div class="plan-name">pro plan</div> 
+         <div class="price">$49<span>/month</span></div>
+          <ul class="features">
+           <li>50gb storage    </li>
+           <li>20users         </li>
+           <li>priority support</li> 
+          </ul>
+          <a href="#" class="cta-button">choose plan</a>
+         </div>
+         <div class="pricing-card">
+          <div class="plan-name">premium plan</div> 
+          <div class="price">$99<span>/month</span></div>
+          <ul class="features">
+           <li>unlimited storage </li>
+           <li>unlimited users   </li>
+           <li>24/7 support      </li> 
+          </ul>
+          <a href="#" class="cta-button">choose plan</a>
+          </div>
+          </div>
+    </body>
+</html>
